@@ -1,0 +1,19 @@
+{
+  "id": "karate-dsl-api-testing",
+  "name": "Karate DSL API Testing",
+  "slug": "karate-dsl-api-testing",
+  "summary": "BDD-style API testing with Karate DSL: readable specs, JSON matching, and data-driven scenarios",
+  "category": "API",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 44,
+  "agents": [
+    "cursor",
+    "claude-code"
+  ],
+  "tags": [
+    "api",
+    "karate",
+    "bdd"
+  ]
+}

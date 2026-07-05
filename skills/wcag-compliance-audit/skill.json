@@ -1,0 +1,21 @@
+{
+  "id": "wcag-compliance-audit",
+  "name": "WCAG Compliance Audit",
+  "slug": "wcag-compliance-audit",
+  "summary": "Manual and automated WCAG 2.2 AA audit methodology with a structured findings checklist",
+  "category": "Accessibility",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 48,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "accessibility",
+    "wcag",
+    "audit",
+    "a11y"
+  ]
+}

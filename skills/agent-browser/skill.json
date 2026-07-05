@@ -1,0 +1,21 @@
+{
+  "id": "agent-browser",
+  "name": "Agent Browser",
+  "slug": "agent-browser",
+  "summary": "Programmatic browser automation for agents. Navigate URLs, capture interactive elements with refs, fill forms, take screenshots, generate PDFs, and run parallel sessions.",
+  "category": "Browser",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 47,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot",
+    "windsurf"
+  ],
+  "tags": [
+    "e2e",
+    "visual",
+    "playwright"
+  ]
+}

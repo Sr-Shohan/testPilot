@@ -1,0 +1,20 @@
+{
+  "id": "mocha-chai",
+  "name": "Mocha & Chai",
+  "slug": "mocha-chai",
+  "summary": "Flexible Node unit testing with the Mocha runner and Chai assertions (BDD/TDD styles)",
+  "category": "Unit",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 48,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "unit",
+    "mocha",
+    "chai"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "pa11y-ci-accessibility",
+  "name": "Pa11y CI Accessibility",
+  "slug": "pa11y-ci-accessibility",
+  "summary": "Run Pa11y accessibility audits across many URLs and gate CI on WCAG thresholds",
+  "category": "Accessibility",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 41,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "accessibility",
+    "pa11y",
+    "ci-cd",
+    "a11y"
+  ]
+}

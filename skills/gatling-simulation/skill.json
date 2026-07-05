@@ -1,0 +1,20 @@
+{
+  "id": "gatling-simulation",
+  "name": "Gatling Simulation",
+  "slug": "gatling-simulation",
+  "summary": "Code-first load testing with Gatling simulations, injection profiles, and assertions",
+  "category": "Performance",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 47,
+  "agents": [
+    "cursor",
+    "claude-code"
+  ],
+  "tags": [
+    "performance",
+    "gatling",
+    "load",
+    "scala"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "cicd-pipeline-config",
+  "name": "CI/CD Pipeline Config",
+  "slug": "cicd-pipeline-config",
+  "summary": "Configure testing in CI/CD pipelines for GitHub Actions, Jenkins, and GitLab CI",
+  "category": "CI/CD",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 28,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot",
+    "windsurf"
+  ],
+  "tags": [
+    "integration",
+    "ci-cd"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rest-assured-api-automation-framework",
+  "name": "REST Assured API Automation Framework",
+  "slug": "rest-assured-api-automation-framework",
+  "summary": "Production-grade REST API automation framework with REST Assured, POJO serialization using GSON, PayloadManager pattern, E2E integration workflows with TestNG ITestContext, and Allure reporting.",
+  "category": "API",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 28,
+  "agents": [
+    "cursor",
+    "claude-code"
+  ],
+  "tags": [
+    "api",
+    "integration",
+    "rest-assured"
+  ]
+}

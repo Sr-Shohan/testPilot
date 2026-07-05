@@ -1,0 +1,21 @@
+{
+  "id": "playwright-e2e",
+  "name": "Playwright E2E Testing",
+  "slug": "playwright-e2e",
+  "summary": "Comprehensive Playwright end-to-end testing patterns with Page Object Model, fixtures, and best practices",
+  "category": "E2E",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 86,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot",
+    "windsurf"
+  ],
+  "tags": [
+    "e2e",
+    "visual",
+    "playwright"
+  ]
+}

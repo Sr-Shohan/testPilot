@@ -1,0 +1,21 @@
+{
+  "id": "supertest-api-testing",
+  "name": "Supertest API Testing",
+  "slug": "supertest-api-testing",
+  "summary": "Integration-test Express/Node HTTP APIs in-process with Supertest and Jest",
+  "category": "API",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 51,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "api",
+    "supertest",
+    "node",
+    "integration"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "postman-newman-collections",
+  "name": "Postman & Newman Collections",
+  "slug": "postman-newman-collections",
+  "summary": "Build Postman collections with tests and run them headless in CI with Newman",
+  "category": "API",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 68,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot",
+    "windsurf"
+  ],
+  "tags": [
+    "api",
+    "postman",
+    "newman",
+    "ci-cd"
+  ]
+}

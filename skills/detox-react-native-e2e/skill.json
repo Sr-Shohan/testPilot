@@ -1,0 +1,21 @@
+{
+  "id": "detox-react-native-e2e",
+  "name": "Detox React Native E2E",
+  "slug": "detox-react-native-e2e",
+  "summary": "Gray-box E2E testing for React Native with Detox and its synchronization engine",
+  "category": "E2E",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 43,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "e2e",
+    "detox",
+    "react-native",
+    "mobile"
+  ]
+}

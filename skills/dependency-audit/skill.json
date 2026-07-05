@@ -1,0 +1,21 @@
+{
+  "id": "dependency-audit",
+  "name": "Dependency Vulnerability Audit",
+  "slug": "dependency-audit",
+  "summary": "Audit and remediate vulnerable dependencies with npm audit and OWASP Dependency-Check",
+  "category": "Security",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 43,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "security",
+    "sca",
+    "npm-audit",
+    "ci-cd"
+  ]
+}

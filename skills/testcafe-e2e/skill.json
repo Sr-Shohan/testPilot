@@ -1,0 +1,18 @@
+{
+  "id": "testcafe-e2e",
+  "name": "TestCafe E2E",
+  "slug": "testcafe-e2e",
+  "summary": "Zero-config E2E testing with TestCafe: no WebDriver, built-in waiting, and smart assertions",
+  "category": "E2E",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 41,
+  "agents": [
+    "cursor",
+    "claude-code"
+  ],
+  "tags": [
+    "e2e",
+    "testcafe"
+  ]
+}

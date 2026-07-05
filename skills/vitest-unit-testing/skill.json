@@ -1,0 +1,19 @@
+{
+  "id": "vitest-unit-testing",
+  "name": "Vitest Unit Testing",
+  "slug": "vitest-unit-testing",
+  "summary": "Blazing fast Vite-native unit testing with Jest-compatible API and ESM support",
+  "category": "Unit",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 42,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "unit",
+    "jest"
+  ]
+}

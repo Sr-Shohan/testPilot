@@ -1,0 +1,20 @@
+{
+  "id": "webdriverio-e2e",
+  "name": "WebdriverIO E2E",
+  "slug": "webdriverio-e2e",
+  "summary": "Cross-browser and mobile E2E testing with WebdriverIO, its selectors, and auto-waiting",
+  "category": "E2E",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 55,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "e2e",
+    "webdriverio",
+    "selenium"
+  ]
+}

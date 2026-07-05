@@ -1,0 +1,21 @@
+{
+  "id": "secrets-scanning",
+  "name": "Secrets Scanning",
+  "slug": "secrets-scanning",
+  "summary": "Detect committed credentials and secrets with Gitleaks and TruffleHog, including git history",
+  "category": "Security",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 46,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "security",
+    "secrets",
+    "gitleaks",
+    "trufflehog"
+  ]
+}

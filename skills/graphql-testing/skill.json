@@ -1,0 +1,20 @@
+{
+  "id": "graphql-testing",
+  "name": "GraphQL Testing",
+  "slug": "graphql-testing",
+  "summary": "Test GraphQL queries, mutations, error handling, and schema with realistic assertions",
+  "category": "API",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 56,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot",
+    "windsurf"
+  ],
+  "tags": [
+    "api",
+    "graphql"
+  ]
+}

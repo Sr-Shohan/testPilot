@@ -1,0 +1,20 @@
+{
+  "id": "storybook-component-testing",
+  "name": "Storybook Component Testing",
+  "slug": "storybook-component-testing",
+  "summary": "Test React, Vue, and Angular components in isolation with Storybook interactions and play functions",
+  "category": "Unit",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 29,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "unit",
+    "visual",
+    "jest"
+  ]
+}

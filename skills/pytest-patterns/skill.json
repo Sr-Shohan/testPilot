@@ -1,0 +1,20 @@
+{
+  "id": "pytest-patterns",
+  "name": "Pytest Patterns",
+  "slug": "pytest-patterns",
+  "summary": "Python testing with pytest fixtures, parametrize, markers, and plugins",
+  "category": "Unit",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 41,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "unit",
+    "integration",
+    "pytest"
+  ]
+}

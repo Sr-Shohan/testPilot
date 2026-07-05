@@ -1,0 +1,20 @@
+{
+  "id": "cypress-e2e-testing",
+  "name": "Cypress E2E Testing",
+  "slug": "cypress-e2e-testing",
+  "summary": "Cypress end-to-end testing with custom commands, intercepts, and component testing",
+  "category": "E2E",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 58,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot",
+    "windsurf"
+  ],
+  "tags": [
+    "e2e",
+    "cypress"
+  ]
+}

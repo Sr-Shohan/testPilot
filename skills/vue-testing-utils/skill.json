@@ -1,0 +1,19 @@
+{
+  "id": "vue-testing-utils",
+  "name": "Vue Testing Utils",
+  "slug": "vue-testing-utils",
+  "summary": "Official Vue.js testing utilities for component mounting, mocking, and assertions",
+  "category": "Unit",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 31,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "unit",
+    "jest"
+  ]
+}

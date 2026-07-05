@@ -1,0 +1,22 @@
+{
+  "id": "api-test-suite-generator",
+  "name": "API Test Suite Generator Skill",
+  "slug": "api-test-suite-generator",
+  "summary": "Auto-generate REST and GraphQL test suites from OpenAPI specs",
+  "category": "API",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 40,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "api",
+    "rest",
+    "graphql",
+    "openapi",
+    "postman"
+  ]
+}

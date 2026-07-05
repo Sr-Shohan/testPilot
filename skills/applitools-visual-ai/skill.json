@@ -1,0 +1,21 @@
+{
+  "id": "applitools-visual-ai",
+  "name": "Applitools Visual AI",
+  "slug": "applitools-visual-ai",
+  "summary": "AI-powered visual testing with Applitools Eyes that ignores noise and flags real changes",
+  "category": "Browser",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 45,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "browser",
+    "visual",
+    "applitools",
+    "ai"
+  ]
+}

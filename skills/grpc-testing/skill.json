@@ -1,0 +1,20 @@
+{
+  "id": "grpc-testing",
+  "name": "gRPC Testing",
+  "slug": "grpc-testing",
+  "summary": "Test gRPC services with grpcurl and client stubs, covering unary and streaming RPCs",
+  "category": "API",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 38,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "api",
+    "grpc",
+    "protobuf"
+  ]
+}

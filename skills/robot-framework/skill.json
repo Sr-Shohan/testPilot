@@ -1,0 +1,21 @@
+{
+  "id": "robot-framework",
+  "name": "Robot Framework",
+  "slug": "robot-framework",
+  "summary": "Keyword-driven, readable acceptance testing with Robot Framework and Browser/Selenium libraries",
+  "category": "E2E",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 47,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "e2e",
+    "robot-framework",
+    "python",
+    "bdd"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "appium-mobile-testing",
+  "name": "Appium Mobile Testing",
+  "slug": "appium-mobile-testing",
+  "summary": "Cross-platform native and hybrid mobile E2E testing with Appium for iOS and Android",
+  "category": "E2E",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 58,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "e2e",
+    "appium",
+    "mobile"
+  ]
+}

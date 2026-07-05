@@ -1,0 +1,20 @@
+{
+  "id": "code-coverage-analysis",
+  "name": "Code Coverage Analysis",
+  "slug": "code-coverage-analysis",
+  "summary": "Track test coverage with Istanbul/nyc, generate reports, and enforce thresholds",
+  "category": "Unit",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 30,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "unit",
+    "code-quality",
+    "jest"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "jest-unit-testing",
+  "name": "Jest Unit Testing",
+  "slug": "jest-unit-testing",
+  "summary": "Jest unit testing patterns with mocking, spies, snapshots, and async testing",
+  "category": "Unit",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 64,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot",
+    "windsurf"
+  ],
+  "tags": [
+    "unit",
+    "jest"
+  ]
+}

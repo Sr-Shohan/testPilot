@@ -1,0 +1,20 @@
+{
+  "id": "espresso-android-testing",
+  "name": "Espresso Android Testing",
+  "slug": "espresso-android-testing",
+  "summary": "Fast, reliable Android UI testing with Espresso's view matchers, actions, and assertions",
+  "category": "E2E",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 42,
+  "agents": [
+    "cursor",
+    "claude-code"
+  ],
+  "tags": [
+    "e2e",
+    "espresso",
+    "android",
+    "mobile"
+  ]
+}

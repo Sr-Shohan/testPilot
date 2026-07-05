@@ -1,0 +1,19 @@
+{
+  "id": "selenium-grid",
+  "name": "Selenium Grid",
+  "slug": "selenium-grid",
+  "summary": "Scale cross-browser tests in parallel with a self-hosted Selenium Grid (Docker/Kubernetes)",
+  "category": "Browser",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 44,
+  "agents": [
+    "cursor",
+    "claude-code"
+  ],
+  "tags": [
+    "browser",
+    "selenium",
+    "grid"
+  ]
+}

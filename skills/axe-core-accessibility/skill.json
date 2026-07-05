@@ -1,0 +1,22 @@
+{
+  "id": "axe-core-accessibility",
+  "name": "axe-core Accessibility Testing",
+  "slug": "axe-core-accessibility",
+  "summary": "Automated WCAG checks with axe-core integrated into unit and E2E tests",
+  "category": "Accessibility",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 63,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot",
+    "windsurf"
+  ],
+  "tags": [
+    "accessibility",
+    "axe",
+    "wcag",
+    "a11y"
+  ]
+}

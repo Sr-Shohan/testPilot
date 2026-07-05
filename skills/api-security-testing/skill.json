@@ -1,0 +1,21 @@
+{
+  "id": "api-security-testing",
+  "name": "API Security Testing",
+  "slug": "api-security-testing",
+  "summary": "Test APIs against the OWASP API Security Top 10: authz, BOLA, mass assignment, and rate limits",
+  "category": "Security",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 55,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "security",
+    "api",
+    "owasp",
+    "auth"
+  ]
+}

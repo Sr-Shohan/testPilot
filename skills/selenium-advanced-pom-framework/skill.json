@@ -1,0 +1,18 @@
+{
+  "id": "selenium-advanced-pom-framework",
+  "name": "Selenium Advanced POM Framework",
+  "slug": "selenium-advanced-pom-framework",
+  "summary": "Advanced Selenium WebDriver framework with three Page Object Model patterns (Basic POM, Improved POM, Page Factory), retry mechanisms, Allure reporting, Excel data-driven testing, and Selenoid grid support.",
+  "category": "E2E",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 34,
+  "agents": [
+    "cursor",
+    "claude-code"
+  ],
+  "tags": [
+    "e2e",
+    "selenium"
+  ]
+}

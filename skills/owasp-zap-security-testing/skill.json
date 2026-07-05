@@ -1,0 +1,21 @@
+{
+  "id": "owasp-zap-security-testing",
+  "name": "OWASP ZAP Security Testing",
+  "slug": "owasp-zap-security-testing",
+  "summary": "Automated DAST scanning with OWASP ZAP for baseline and full active scans in CI",
+  "category": "Security",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 61,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "security",
+    "zap",
+    "dast",
+    "owasp"
+  ]
+}

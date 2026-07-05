@@ -1,0 +1,20 @@
+{
+  "id": "junit5",
+  "name": "JUnit 5",
+  "slug": "junit5",
+  "summary": "Modern Java unit testing with JUnit 5: lifecycle, parameterized tests, and assertions",
+  "category": "Unit",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 57,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "unit",
+    "junit",
+    "java"
+  ]
+}

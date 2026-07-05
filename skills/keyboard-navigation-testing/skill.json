@@ -1,0 +1,20 @@
+{
+  "id": "keyboard-navigation-testing",
+  "name": "Keyboard Navigation Testing",
+  "slug": "keyboard-navigation-testing",
+  "summary": "Verify full keyboard operability: focus order, visible focus, traps, and skip links",
+  "category": "Accessibility",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 42,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "accessibility",
+    "keyboard",
+    "a11y"
+  ]
+}

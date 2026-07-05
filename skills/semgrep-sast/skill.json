@@ -1,0 +1,20 @@
+{
+  "id": "semgrep-sast",
+  "name": "Semgrep SAST",
+  "slug": "semgrep-sast",
+  "summary": "Static application security testing with Semgrep rules for code-level vulnerabilities",
+  "category": "Security",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 52,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "security",
+    "sast",
+    "semgrep"
+  ]
+}

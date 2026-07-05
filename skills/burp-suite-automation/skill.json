@@ -1,0 +1,19 @@
+{
+  "id": "burp-suite-automation",
+  "name": "Burp Suite Automation",
+  "slug": "burp-suite-automation",
+  "summary": "Headless Burp Suite scans and API-driven security automation for CI pipelines",
+  "category": "Security",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 44,
+  "agents": [
+    "cursor",
+    "claude-code"
+  ],
+  "tags": [
+    "security",
+    "burp",
+    "dast"
+  ]
+}

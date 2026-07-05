@@ -1,0 +1,21 @@
+{
+  "id": "trivy-container-scanning",
+  "name": "Trivy Container Scanning",
+  "slug": "trivy-container-scanning",
+  "summary": "Scan container images, filesystems, and IaC for vulnerabilities and misconfigurations with Trivy",
+  "category": "Security",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 49,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "security",
+    "trivy",
+    "containers",
+    "docker"
+  ]
+}

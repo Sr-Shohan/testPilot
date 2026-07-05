@@ -1,0 +1,19 @@
+{
+  "id": "nightwatch-e2e",
+  "name": "Nightwatch.js E2E",
+  "slug": "nightwatch-e2e",
+  "summary": "Selenium/W3C E2E testing with Nightwatch.js page objects and integrated test runner",
+  "category": "E2E",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 39,
+  "agents": [
+    "cursor",
+    "claude-code"
+  ],
+  "tags": [
+    "e2e",
+    "nightwatch",
+    "selenium"
+  ]
+}

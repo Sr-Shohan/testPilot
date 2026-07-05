@@ -1,0 +1,19 @@
+{
+  "id": "playwright-api-testing",
+  "name": "Playwright API Testing",
+  "slug": "playwright-api-testing",
+  "summary": "API testing with Playwright APIRequestContext for REST and GraphQL endpoints",
+  "category": "API",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 32,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "api",
+    "playwright"
+  ]
+}

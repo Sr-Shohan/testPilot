@@ -1,0 +1,20 @@
+{
+  "id": "color-contrast-testing",
+  "name": "Color Contrast Testing",
+  "slug": "color-contrast-testing",
+  "summary": "Verify text and UI contrast ratios meet WCAG 2.2 AA/AAA using automated and design-token checks",
+  "category": "Accessibility",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 35,
+  "agents": [
+    "cursor",
+    "claude-code"
+  ],
+  "tags": [
+    "accessibility",
+    "contrast",
+    "wcag",
+    "a11y"
+  ]
+}

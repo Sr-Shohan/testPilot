@@ -1,0 +1,22 @@
+{
+  "id": "snyk-dependency-scanning",
+  "name": "Snyk Dependency Scanning",
+  "slug": "snyk-dependency-scanning",
+  "summary": "Software composition analysis with Snyk for open-source, container, and IaC vulnerabilities",
+  "category": "Security",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 57,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot",
+    "windsurf"
+  ],
+  "tags": [
+    "security",
+    "snyk",
+    "sca",
+    "ci-cd"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "sinon-mocking",
+  "name": "Sinon Mocking",
+  "slug": "sinon-mocking",
+  "summary": "Spies, stubs, mocks, and fake timers for JavaScript tests with Sinon.JS",
+  "category": "Unit",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 41,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "unit",
+    "sinon",
+    "mocking"
+  ]
+}

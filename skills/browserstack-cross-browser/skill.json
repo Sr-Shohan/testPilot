@@ -1,0 +1,20 @@
+{
+  "id": "browserstack-cross-browser",
+  "name": "BrowserStack Cross-Browser",
+  "slug": "browserstack-cross-browser",
+  "summary": "Run automated tests across real browsers and devices on the BrowserStack cloud grid",
+  "category": "Browser",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 51,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "browser",
+    "browserstack",
+    "cross-browser"
+  ]
+}

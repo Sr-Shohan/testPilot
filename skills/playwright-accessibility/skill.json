@@ -1,0 +1,22 @@
+{
+  "id": "playwright-accessibility",
+  "name": "Playwright Accessibility",
+  "slug": "playwright-accessibility",
+  "summary": "Accessibility testing inside Playwright E2E flows using @axe-core/playwright and snapshots",
+  "category": "Accessibility",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 58,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot",
+    "windsurf"
+  ],
+  "tags": [
+    "accessibility",
+    "playwright",
+    "axe",
+    "a11y"
+  ]
+}

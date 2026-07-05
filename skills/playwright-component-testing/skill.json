@@ -1,0 +1,21 @@
+{
+  "id": "playwright-component-testing",
+  "name": "Playwright Component Testing",
+  "slug": "playwright-component-testing",
+  "summary": "Render and test framework components in a real browser with Playwright component testing",
+  "category": "E2E",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 50,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot",
+    "windsurf"
+  ],
+  "tags": [
+    "e2e",
+    "playwright",
+    "component"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "puppeteer-automation",
+  "name": "Puppeteer Automation",
+  "slug": "puppeteer-automation",
+  "summary": "Headless Chrome automation with Puppeteer for web scraping, PDF generation, and E2E testing",
+  "category": "Browser",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 38,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "e2e",
+    "browser-automation",
+    "playwright"
+  ]
+}

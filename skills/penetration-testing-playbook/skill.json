@@ -1,0 +1,19 @@
+{
+  "id": "penetration-testing-playbook",
+  "name": "Penetration Testing Playbook",
+  "slug": "penetration-testing-playbook",
+  "summary": "A structured web pentest playbook: recon, mapping, exploitation, and reporting aligned to OWASP",
+  "category": "Security",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 38,
+  "agents": [
+    "cursor",
+    "claude-code"
+  ],
+  "tags": [
+    "security",
+    "pentest",
+    "owasp"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "cypress-axe-accessibility",
+  "name": "Cypress Axe Accessibility",
+  "slug": "cypress-axe-accessibility",
+  "summary": "Integrate axe-core into Cypress with cypress-axe for per-page and per-component a11y checks",
+  "category": "Accessibility",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 45,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "accessibility",
+    "cypress",
+    "axe",
+    "a11y"
+  ]
+}

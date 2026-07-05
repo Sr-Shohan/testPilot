@@ -1,0 +1,22 @@
+{
+  "id": "cucumber-bdd",
+  "name": "Cucumber BDD",
+  "slug": "cucumber-bdd",
+  "summary": "Behavior-driven testing with Cucumber: Gherkin scenarios mapped to step definitions",
+  "category": "E2E",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 60,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot",
+    "windsurf"
+  ],
+  "tags": [
+    "e2e",
+    "cucumber",
+    "bdd",
+    "gherkin"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "wiremock-service-virtualization",
+  "name": "WireMock Service Virtualization",
+  "slug": "wiremock-service-virtualization",
+  "summary": "Stub and simulate HTTP dependencies with WireMock, including faults and latency",
+  "category": "API",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 40,
+  "agents": [
+    "cursor",
+    "claude-code"
+  ],
+  "tags": [
+    "api",
+    "wiremock",
+    "mocking"
+  ]
+}

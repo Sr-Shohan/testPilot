@@ -1,0 +1,20 @@
+{
+  "id": "screen-reader-testing",
+  "name": "Screen Reader Testing",
+  "slug": "screen-reader-testing",
+  "summary": "Manual screen reader testing playbook for NVDA, VoiceOver, and JAWS across key flows",
+  "category": "Accessibility",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 39,
+  "agents": [
+    "cursor",
+    "claude-code"
+  ],
+  "tags": [
+    "accessibility",
+    "nvda",
+    "voiceover",
+    "a11y"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "artillery-load-testing",
+  "name": "Artillery Load Testing",
+  "slug": "artillery-load-testing",
+  "summary": "YAML-driven load and smoke testing with Artillery for HTTP, WebSocket, and Socket.IO",
+  "category": "Performance",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 50,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "performance",
+    "artillery",
+    "load"
+  ]
+}

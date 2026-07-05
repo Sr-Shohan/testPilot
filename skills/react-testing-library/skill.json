@@ -1,0 +1,21 @@
+{
+  "id": "react-testing-library",
+  "name": "React Testing Library",
+  "slug": "react-testing-library",
+  "summary": "User-centric React component testing with queries, events, and async utilities",
+  "category": "Unit",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 53,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot",
+    "windsurf"
+  ],
+  "tags": [
+    "unit",
+    "integration",
+    "jest"
+  ]
+}

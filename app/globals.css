@@ -1,0 +1,193 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-zinc-200 antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  /* Light mode overrides */
+  html:not(.dark) {
+    color-scheme: light;
+  }
+  html:not(.dark) body {
+    @apply bg-white text-zinc-800;
+  }
+
+  ::selection {
+    @apply bg-accent/30 text-white;
+  }
+
+  *:focus-visible {
+    @apply outline-none ring-2 ring-accent/70 ring-offset-2 ring-offset-bg;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .card {
+    @apply rounded-xl border border-border bg-bg-card shadow-card transition-colors;
+  }
+  html:not(.dark) .card {
+    @apply border-zinc-200 bg-white;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition-all focus-visible:ring-2;
+  }
+  .btn-primary {
+    @apply bg-accent text-black hover:bg-accent-soft;
+  }
+  .btn-secondary {
+    @apply border border-border bg-bg-elevated text-zinc-200 hover:border-accent/50 hover:text-white;
+  }
+  html:not(.dark) .btn-secondary {
+    @apply border-zinc-300 bg-zinc-50 text-zinc-700 hover:text-black;
+  }
+
+  .badge {
+    @apply inline-flex items-center rounded-full border border-border px-2.5 py-0.5 text-xs font-medium;
+  }
+}
+
+/* --- Markdown / prose styling for the skill detail page --- */
+.prose-skill {
+  @apply text-[15px] leading-7 text-zinc-300;
+}
+html:not(.dark) .prose-skill {
+  @apply text-zinc-700;
+}
+
+.prose-skill h1 {
+  @apply mb-4 mt-0 text-3xl font-bold tracking-tight text-white;
+}
+.prose-skill h2 {
+  @apply mb-3 mt-10 scroll-mt-24 border-b border-border pb-2 text-2xl font-semibold text-white;
+}
+.prose-skill h3 {
+  @apply mb-2 mt-8 scroll-mt-24 text-xl font-semibold text-white;
+}
+.prose-skill h4 {
+  @apply mb-2 mt-6 text-lg font-semibold text-white;
+}
+html:not(.dark) .prose-skill :is(h1, h2, h3, h4) {
+  @apply text-zinc-900;
+}
+
+.prose-skill p {
+  @apply my-4;
+}
+.prose-skill a {
+  @apply font-medium text-accent underline decoration-accent/40 underline-offset-2 hover:decoration-accent;
+}
+.prose-skill strong {
+  @apply font-semibold text-white;
+}
+html:not(.dark) .prose-skill strong {
+  @apply text-zinc-900;
+}
+.prose-skill ul {
+  @apply my-4 list-disc space-y-1.5 pl-6;
+}
+.prose-skill ol {
+  @apply my-4 list-decimal space-y-1.5 pl-6;
+}
+.prose-skill li {
+  @apply pl-1 marker:text-accent/70;
+}
+.prose-skill blockquote {
+  @apply my-4 border-l-2 border-accent/50 pl-4 italic text-zinc-400;
+}
+.prose-skill hr {
+  @apply my-8 border-border;
+}
+
+/* Inline code */
+.prose-skill :not(pre) > code {
+  @apply rounded-md border border-border bg-bg-elevated px-1.5 py-0.5 font-mono text-[0.85em] text-accent;
+}
+html:not(.dark) .prose-skill :not(pre) > code {
+  @apply border-zinc-200 bg-zinc-100 text-accent-muted;
+}
+
+/* Tables */
+.prose-skill table {
+  @apply my-6 w-full border-collapse overflow-hidden rounded-lg text-sm;
+}
+.prose-skill thead {
+  @apply bg-bg-elevated;
+}
+.prose-skill th {
+  @apply border border-border px-3 py-2 text-left font-semibold text-white;
+}
+.prose-skill td {
+  @apply border border-border px-3 py-2 align-top;
+}
+html:not(.dark) .prose-skill :is(th, td) {
+  @apply border-zinc-200;
+}
+
+/* Shiki code blocks */
+.prose-skill pre {
+  @apply relative my-5 overflow-x-auto rounded-xl border border-border p-4 text-[13px] leading-6;
+}
+.prose-skill pre code {
+  @apply font-mono;
+  counter-reset: none;
+}
+
+/* Shiki dark/light theme switching driven by the .dark class */
+.prose-skill pre.shiki,
+.prose-skill pre.shiki span {
+  color: var(--shiki-dark, inherit) !important;
+}
+.prose-skill pre.shiki {
+  background-color: var(--shiki-dark-bg, #0d1117) !important;
+}
+html:not(.dark) .prose-skill pre.shiki,
+html:not(.dark) .prose-skill pre.shiki span {
+  color: var(--shiki-light, inherit) !important;
+}
+html:not(.dark) .prose-skill pre.shiki {
+  background-color: var(--shiki-light-bg, #f6f8fa) !important;
+}
+
+/* Copy button injected on code blocks */
+.code-copy-btn {
+  @apply absolute right-2 top-2 z-10 rounded-md border border-border bg-bg-elevated/90 px-2 py-1 text-xs font-medium text-zinc-300 opacity-0 backdrop-blur transition-opacity hover:text-white;
+}
+.prose-skill pre:hover .code-copy-btn {
+  @apply opacity-100;
+}
+.code-copy-btn.copied {
+  @apply border-accent/60 text-accent opacity-100;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  height: 10px;
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply rounded-full bg-border;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-muted-soft;
+}

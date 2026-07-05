@@ -1,0 +1,21 @@
+{
+  "id": "openapi-schema-validation",
+  "name": "OpenAPI Schema Validation",
+  "slug": "openapi-schema-validation",
+  "summary": "Validate API responses and requests against an OpenAPI spec to catch contract drift",
+  "category": "API",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 49,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "api",
+    "openapi",
+    "schema",
+    "contract"
+  ]
+}

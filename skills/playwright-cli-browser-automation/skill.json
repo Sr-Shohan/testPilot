@@ -1,0 +1,20 @@
+{
+  "id": "playwright-cli-browser-automation",
+  "name": "Playwright CLI Browser Automation",
+  "slug": "playwright-cli-browser-automation",
+  "summary": "Command-line browser automation with Playwright CLI for navigation, snapshots, uploads, downloads, tracing, and QA workflows.",
+  "category": "Browser",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 66,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "e2e",
+    "visual",
+    "playwright"
+  ]
+}

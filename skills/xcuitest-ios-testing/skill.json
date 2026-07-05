@@ -1,0 +1,20 @@
+{
+  "id": "xcuitest-ios-testing",
+  "name": "XCUITest iOS Testing",
+  "slug": "xcuitest-ios-testing",
+  "summary": "Native iOS UI testing with XCUITest: element queries, accessibility identifiers, and assertions",
+  "category": "E2E",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 36,
+  "agents": [
+    "cursor",
+    "claude-code"
+  ],
+  "tags": [
+    "e2e",
+    "xcuitest",
+    "ios",
+    "mobile"
+  ]
+}

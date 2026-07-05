@@ -1,0 +1,19 @@
+{
+  "id": "sql-injection-testing",
+  "name": "SQL Injection Testing",
+  "slug": "sql-injection-testing",
+  "summary": "Detect and validate fixes for SQL injection using sqlmap and parameterized-query assertions",
+  "category": "Security",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 40,
+  "agents": [
+    "cursor",
+    "claude-code"
+  ],
+  "tags": [
+    "security",
+    "sqli",
+    "injection"
+  ]
+}

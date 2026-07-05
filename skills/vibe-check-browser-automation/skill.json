@@ -1,0 +1,21 @@
+{
+  "id": "vibe-check-browser-automation",
+  "name": "Vibe Check - Browser Automation",
+  "slug": "vibe-check-browser-automation",
+  "summary": "AI-native browser automation — 81 CLI commands for navigating pages, filling forms, clicking elements, taking screenshots, and managing tabs. 2.6k+ GitHub stars.",
+  "category": "Browser",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 75,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot",
+    "windsurf"
+  ],
+  "tags": [
+    "e2e",
+    "visual",
+    "playwright"
+  ]
+}

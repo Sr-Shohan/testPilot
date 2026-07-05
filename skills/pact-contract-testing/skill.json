@@ -1,0 +1,20 @@
+{
+  "id": "pact-contract-testing",
+  "name": "Pact Contract Testing",
+  "slug": "pact-contract-testing",
+  "summary": "Consumer-driven contract testing with Pact to keep microservices compatible",
+  "category": "API",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 53,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "api",
+    "contract",
+    "pact"
+  ]
+}

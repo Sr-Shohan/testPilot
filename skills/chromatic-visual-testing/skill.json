@@ -1,0 +1,21 @@
+{
+  "id": "chromatic-visual-testing",
+  "name": "Chromatic Visual Testing",
+  "slug": "chromatic-visual-testing",
+  "summary": "Visual regression and review for Storybook stories with Chromatic's cloud snapshots",
+  "category": "Browser",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 40,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "browser",
+    "visual",
+    "storybook",
+    "chromatic"
+  ]
+}

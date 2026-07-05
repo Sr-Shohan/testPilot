@@ -1,0 +1,20 @@
+{
+  "id": "msw-api-mocking",
+  "name": "MSW API Mocking",
+  "slug": "msw-api-mocking",
+  "summary": "Mock Service Worker for seamless API mocking in browser and Node.js environments",
+  "category": "API",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 33,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "unit",
+    "integration",
+    "jest"
+  ]
+}

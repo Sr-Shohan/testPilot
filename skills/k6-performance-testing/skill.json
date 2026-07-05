@@ -1,0 +1,20 @@
+{
+  "id": "k6-performance-testing",
+  "name": "k6 Performance Testing",
+  "slug": "k6-performance-testing",
+  "summary": "Modern load testing with k6 including thresholds, scenarios, and custom metrics",
+  "category": "Performance",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 35,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "performance",
+    "load",
+    "k6"
+  ]
+}

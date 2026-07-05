@@ -1,0 +1,22 @@
+{
+  "id": "cypress-bidder-report-validation",
+  "name": "Cypress Bidder Report Data Validation Skill",
+  "slug": "cypress-bidder-report-validation",
+  "summary": "Validate campaign report metrics (viewability, CTR, funnel consistency) via DSP API after demo page ad delivery",
+  "category": "E2E",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 26,
+  "agents": [
+    "cursor",
+    "claude-code"
+  ],
+  "tags": [
+    "cypress",
+    "api",
+    "report-validation",
+    "bidder",
+    "viewability",
+    "ctr"
+  ]
+}

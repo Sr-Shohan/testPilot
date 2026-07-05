@@ -1,0 +1,20 @@
+{
+  "id": "lighthouse-performance",
+  "name": "Lighthouse Performance",
+  "slug": "lighthouse-performance",
+  "summary": "Automated performance, accessibility, and SEO auditing with Google Lighthouse",
+  "category": "Performance",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 36,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "performance",
+    "accessibility",
+    "playwright"
+  ]
+}

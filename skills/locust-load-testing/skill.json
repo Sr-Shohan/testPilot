@@ -1,0 +1,21 @@
+{
+  "id": "locust-load-testing",
+  "name": "Locust Load Testing",
+  "slug": "locust-load-testing",
+  "summary": "Python-based load testing with Locust: user classes, tasks, and distributed workers",
+  "category": "Performance",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 46,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot"
+  ],
+  "tags": [
+    "performance",
+    "locust",
+    "python",
+    "load"
+  ]
+}

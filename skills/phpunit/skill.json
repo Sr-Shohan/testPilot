@@ -1,0 +1,19 @@
+{
+  "id": "phpunit",
+  "name": "PHPUnit",
+  "slug": "phpunit",
+  "summary": "PHP unit testing with PHPUnit: data providers, mocks, and coverage",
+  "category": "Unit",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 44,
+  "agents": [
+    "cursor",
+    "claude-code"
+  ],
+  "tags": [
+    "unit",
+    "phpunit",
+    "php"
+  ]
+}

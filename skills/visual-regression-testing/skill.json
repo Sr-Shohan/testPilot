@@ -1,0 +1,21 @@
+{
+  "id": "visual-regression-testing",
+  "name": "Visual Regression Testing",
+  "slug": "visual-regression-testing",
+  "summary": "Catch unintended UI changes with pixel-diff snapshots using Playwright toHaveScreenshot",
+  "category": "Browser",
+  "author": "TestPilot",
+  "version": "1.0.0",
+  "installs": 62,
+  "agents": [
+    "cursor",
+    "claude-code",
+    "copilot",
+    "windsurf"
+  ],
+  "tags": [
+    "browser",
+    "visual",
+    "regression"
+  ]
+}
